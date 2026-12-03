@@ -1,0 +1,1448 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl" data-theme="light">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>STUDORA DZ — معاينة التصميم الجديد | اختبارات ودروس المنهاج الجزائري</title>
+<meta name="description" content="معاينة التصميم الجديد لمنصة STUDORA DZ: اختبارات ودروس المنهاج الجزائري للطور الابتدائي والمتوسط والثانوي، مع الحلول والملخصات.">
+<link rel="icon" href="data:,">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Cairo:wght@400;600;700;800;900&display=swap" rel="stylesheet">
+<style>
+/* ============================================================
+   STUDORA DZ — النموذج الأول للتصميم الجديد
+   الهوية: كحلي #10172A · بنفسجي #7657FF · سماوي #35D5F5
+   ============================================================ */
+:root{
+  --navy:#10172A; --purple:#7657FF; --cyan:#35D5F5;
+  --bg:#F7F8FC; --bg-soft:#EEF0F8;
+  --card:rgba(255,255,255,.72); --card-solid:#FFFFFF;
+  --ink:#10172A; --ink-soft:#4A5468; --ink-faint:#7A8499;
+  --line:rgba(16,23,42,.09);
+  --shadow:0 10px 30px rgba(16,23,42,.08);
+  --shadow-lg:0 24px 60px rgba(16,23,42,.14);
+  --grad:linear-gradient(120deg,#10172A 0%,#3B2A7A 45%,#7657FF 75%,#35D5F5 130%);
+  --grad-btn:linear-gradient(120deg,#7657FF,#5A8CFF 60%,#35D5F5);
+  color-scheme:light;
+}
+[data-theme="dark"]{
+  --bg:#0B0F1D; --bg-soft:#111830;
+  --card:rgba(23,30,54,.66); --card-solid:#171E36;
+  --ink:#F2F4FB; --ink-soft:#B9C1D6; --ink-faint:#8A94B0;
+  --line:rgba(255,255,255,.10);
+  --shadow:0 10px 30px rgba(0,0,0,.35);
+  --shadow-lg:0 24px 60px rgba(0,0,0,.5);
+  color-scheme:dark;
+}
+html{scroll-behavior:smooth}
+body{
+  margin:0; background:var(--bg); color:var(--ink);
+  font-family:"Cairo","Segoe UI",Tahoma,system-ui,sans-serif;
+  line-height:1.7; -webkit-font-smoothing:antialiased;
+  transition:background .35s ease,color .35s ease;
+}
+h1,h2,h3{line-height:1.35;margin:0}
+p{margin:0}
+a{color:inherit}
+button{font-family:inherit;cursor:pointer}
+.wrap{max-width:1120px;margin:0 auto;padding:0 18px}
+
+/* ---------- الترويسة ---------- */
+header.site{
+  position:sticky;top:0;z-index:60;
+  background:var(--card);backdrop-filter:blur(16px);-webkit-backdrop-filter:blur(16px);
+  border-bottom:1px solid var(--line);
+}
+.header-in{display:flex;align-items:center;gap:14px;padding:12px 0;flex-wrap:wrap}
+.brand{display:flex;align-items:center;gap:12px;text-decoration:none}
+.brand-mark{
+  width:46px;height:46px;border-radius:14px;flex:0 0 auto;
+  background:var(--grad-btn);display:grid;place-items:center;
+  color:#fff;font-weight:900;font-size:1.3rem;box-shadow:var(--shadow);
+}
+.brand-name{font-weight:900;font-size:1.25rem;letter-spacing:.3px}
+.brand-name span{color:var(--purple)}
+.brand-tag{font-size:.78rem;color:var(--ink-faint);font-weight:600}
+nav.main-nav{display:flex;gap:6px;margin-inline-start:auto;flex-wrap:wrap}
+nav.main-nav a{
+  text-decoration:none;font-weight:700;font-size:.95rem;color:var(--ink-soft);
+  padding:9px 16px;border-radius:999px;transition:.25s;min-height:36px;display:inline-flex;align-items:center;
+}
+nav.main-nav a:hover,nav.main-nav a.active{background:var(--bg-soft);color:var(--ink)}
+.theme-btn{
+  width:44px;height:44px;border-radius:50%;border:1px solid var(--line);
+  background:var(--card-solid);color:var(--ink);display:grid;place-items:center;
+  box-shadow:var(--shadow);transition:.25s;flex:0 0 auto;
+}
+.theme-btn:hover{transform:rotate(15deg) scale(1.05)}
+.theme-btn svg{width:21px;height:21px}
+[data-theme="light"] .icon-moon{display:block}
+[data-theme="light"] .icon-sun{display:none}
+[data-theme="dark"] .icon-moon{display:none}
+[data-theme="dark"] .icon-sun{display:block}
+
+/* ---------- القسم الترحيبي ---------- */
+.hero{
+  position:relative;overflow:hidden;color:#fff;
+  background:var(--grad);background-size:220% 220%;
+  animation:heroShift 6s ease-in-out infinite alternate;
+  border-radius:0 0 34px 34px;
+}
+@keyframes heroShift{from{background-position:0% 15%}to{background-position:100% 85%}}
+.float-shape{
+  position:absolute;z-index:1;pointer-events:none;
+  background:rgba(255,255,255,.10);border:1px solid rgba(255,255,255,.24);
+  backdrop-filter:blur(4px);-webkit-backdrop-filter:blur(4px);
+  animation:floaty 4s ease-in-out infinite;
+}
+.fs1{width:118px;height:118px;border-radius:28px;top:34px;inset-inline-start:5%}
+.fs2{width:68px;height:68px;border-radius:50%;bottom:40px;inset-inline-end:9%;animation-duration:5s;animation-delay:-3s}
+.fs3{width:50px;height:50px;border-radius:16px;top:128px;inset-inline-end:24%;animation-duration:3.5s;animation-delay:-5s}
+@keyframes floaty{0%,100%{transform:translateY(0) rotate(0deg)}50%{transform:translateY(-32px) rotate(12deg)}}
+.hero::after{
+  content:"";position:absolute;inset:0;pointer-events:none;
+  background:
+    radial-gradient(420px 220px at 88% 12%,rgba(53,213,245,.35),transparent 65%),
+    radial-gradient(520px 300px at 8% 95%,rgba(118,87,255,.4),transparent 65%);
+}
+.hero-in{position:relative;z-index:7;padding:52px 0 46px;text-align:center}
+.hero-badge{
+  display:inline-block;background:rgba(255,255,255,.14);border:1px solid rgba(255,255,255,.25);
+  padding:6px 16px;border-radius:999px;font-size:.85rem;font-weight:700;backdrop-filter:blur(6px);
+}
+.hero h1{font-size:clamp(1.9rem,6vw,3.2rem);font-weight:900;margin:18px auto 10px;max-width:720px}
+.hero p.lead{font-size:clamp(1rem,2.6vw,1.2rem);color:rgba(255,255,255,.88);max-width:620px;margin:0 auto 26px}
+.cta-btn{
+  display:inline-flex;align-items:center;gap:9px;border:none;text-decoration:none;
+  background:#fff;color:#2A1E63;font-weight:900;font-size:1.05rem;
+  padding:14px 32px;border-radius:999px;box-shadow:0 14px 34px rgba(0,0,0,.28);
+  transition:.25s;min-height:52px;
+}
+.cta-btn:hover{transform:translateY(-2px);box-shadow:0 20px 40px rgba(0,0,0,.32)}
+
+/* ---------- البحث الذكي ---------- */
+.search-box{max-width:620px;margin:28px auto 0;position:relative;text-align:start}
+.search-field{
+  display:flex;align-items:center;gap:10px;background:rgba(255,255,255,.97);
+  border-radius:18px;padding:6px 8px 6px 18px;box-shadow:0 18px 40px rgba(0,0,0,.25);
+}
+.search-field svg{width:22px;height:22px;color:#7657FF;flex:0 0 auto;margin-inline-start:8px}
+.search-field input{
+  flex:1;border:none;outline:none;background:transparent;font-family:inherit;
+  font-size:1.02rem;font-weight:600;color:#10172A;min-height:44px;min-width:0;
+}
+.search-field input::placeholder{color:#8A94B0}
+.search-results{
+  position:absolute;top:calc(100% + 10px);inset-inline:0;z-index:40;
+  background:var(--card-solid);color:var(--ink);border-radius:18px;box-shadow:var(--shadow-lg);
+  border:1px solid var(--line);display:none;max-height:380px;overflow-y:auto;
+}
+.search-results.open{display:block}
+.sr-item{
+  display:flex;align-items:center;gap:12px;width:100%;text-align:start;background:none;border:none;
+  padding:13px 18px;font-size:.97rem;font-weight:700;color:var(--ink);transition:.2s;min-height:48px;
+}
+.sr-item:hover{background:var(--bg-soft)}
+.sr-item small{display:block;font-weight:600;color:var(--ink-faint);font-size:.8rem}
+.sr-empty{padding:18px;color:var(--ink-faint);font-weight:600;text-align:center}
+
+/* ---------- شريط الإحصائيات ---------- */
+.stats{display:grid;grid-template-columns:repeat(2,1fr);gap:14px;margin:-30px auto 0;position:relative;z-index:5}
+.stat{
+  background:var(--card);backdrop-filter:blur(14px);-webkit-backdrop-filter:blur(14px);
+  border:1px solid var(--line);border-radius:20px;box-shadow:var(--shadow);
+  padding:20px 16px;text-align:center;
+}
+.stat b{display:block;font-size:clamp(1.6rem,5vw,2.2rem);font-weight:900;color:var(--purple);line-height:1.2}
+.stat span{font-size:.9rem;font-weight:700;color:var(--ink-soft)}
+@media(min-width:760px){.stats{grid-template-columns:repeat(4,1fr)}}
+
+/* ---------- الأقسام العامة ---------- */
+section.block{padding:46px 0 8px}
+.sec-head{text-align:center;max-width:640px;margin:0 auto 26px}
+.sec-head h2{font-size:clamp(1.5rem,4.5vw,2.1rem);font-weight:900}
+.sec-head p{color:var(--ink-soft);font-weight:600;margin-top:6px}
+
+/* تبويبات الأطوار والسنوات */
+.tabs{display:flex;gap:8px;justify-content:center;flex-wrap:wrap;margin-bottom:14px}
+.tab{
+  border:1px solid var(--line);background:var(--card);color:var(--ink-soft);
+  font-weight:800;font-size:1rem;padding:11px 26px;border-radius:999px;transition:.25s;min-height:46px;
+  backdrop-filter:blur(10px);-webkit-backdrop-filter:blur(10px);
+}
+.tab:hover{color:var(--ink);transform:translateY(-1px)}
+.tab.active{background:var(--grad-btn);color:#fff;border-color:transparent;box-shadow:0 10px 24px rgba(118,87,255,.35)}
+.chips{display:flex;gap:8px;justify-content:center;flex-wrap:wrap;margin-bottom:24px}
+.chip{
+  border:1px solid var(--line);background:transparent;color:var(--ink-soft);
+  font-weight:700;font-size:.9rem;padding:8px 18px;border-radius:999px;transition:.25s;min-height:38px;
+}
+.chip.active{background:var(--navy);color:#fff;border-color:var(--navy)}
+[data-theme="dark"] .chip.active{background:var(--purple);border-color:var(--purple)}
+
+/* ---------- بطاقات المواد ---------- */
+.grid{display:grid;grid-template-columns:1fr;gap:16px}
+@media(min-width:620px){.grid{grid-template-columns:repeat(2,1fr)}}
+@media(min-width:960px){.grid{grid-template-columns:repeat(3,1fr)}}
+.card{
+  background:var(--card);backdrop-filter:blur(14px);-webkit-backdrop-filter:blur(14px);
+  border:1px solid var(--line);border-radius:20px;box-shadow:var(--shadow);
+  padding:22px;display:flex;flex-direction:column;gap:10px;
+  transition:transform .25s ease,box-shadow .25s ease;
+}
+.card:hover{transform:translateY(-4px);box-shadow:0 22px 44px rgba(118,87,255,.22),var(--shadow-lg)}
+.card-top{display:flex;align-items:center;gap:13px}
+.card-ico{
+  width:52px;height:52px;border-radius:16px;flex:0 0 auto;display:grid;place-items:center;
+  background:linear-gradient(135deg,rgba(118,87,255,.16),rgba(53,213,245,.16));color:var(--purple);
+}
+.card-ico svg{width:27px;height:27px}
+.card h3{font-size:1.13rem;font-weight:800}
+.card .year{font-size:.82rem;color:var(--ink-faint);font-weight:700}
+.card p.desc{color:var(--ink-soft);font-size:.93rem;font-weight:600;flex:1}
+.meta{display:flex;gap:8px;flex-wrap:wrap}
+.meta span{
+  background:var(--bg-soft);border-radius:999px;padding:4px 12px;
+  font-size:.8rem;font-weight:800;color:var(--ink-soft);
+}
+.meta span b{color:var(--purple)}
+.pbar{height:8px;border-radius:99px;background:var(--bg-soft);overflow:hidden}
+.pbar i{display:block;height:100%;border-radius:99px;background:var(--grad-btn);transition:width .5s ease}
+.pbar-txt{font-size:.8rem;font-weight:700;color:var(--ink-faint)}
+.open-btn{
+  border:none;border-radius:14px;padding:12px;font-weight:900;font-size:.98rem;
+  background:var(--grad-btn);color:#fff;transition:.25s;min-height:48px;width:100%;
+}
+.open-btn:hover{filter:brightness(1.08);transform:translateY(-1px)}
+
+/* ---------- عرض تفاصيل المادة ---------- */
+.detail{display:none}
+.detail.open{display:block}
+.back-btn{
+  display:inline-flex;align-items:center;gap:8px;border:1px solid var(--line);
+  background:var(--card);color:var(--ink);font-weight:800;padding:10px 20px;border-radius:999px;
+  box-shadow:var(--shadow);transition:.25s;min-height:44px;margin-bottom:18px;
+}
+.back-btn:hover{transform:translateY(-1px)}
+.detail-head{
+  background:var(--card);backdrop-filter:blur(14px);-webkit-backdrop-filter:blur(14px);
+  border:1px solid var(--line);border-radius:20px;box-shadow:var(--shadow);padding:24px;margin-bottom:18px;
+}
+.detail-head h2{font-size:1.5rem;font-weight:900}
+.group-title{font-size:1.12rem;font-weight:900;margin:22px 0 12px;display:flex;align-items:center;gap:9px}
+.group-title::before{content:"";width:9px;height:9px;border-radius:50%;background:var(--grad-btn);flex:0 0 auto}
+.item{
+  display:flex;align-items:center;gap:12px;background:var(--card);
+  border:1px solid var(--line);border-radius:16px;padding:12px 16px;margin-bottom:10px;
+  backdrop-filter:blur(10px);-webkit-backdrop-filter:blur(10px);transition:.2s;flex-wrap:wrap;
+}
+.item.done{border-color:rgba(118,87,255,.45)}
+.item label{display:flex;align-items:center;gap:11px;flex:1;cursor:pointer;font-weight:700;font-size:.97rem;min-height:40px;min-width:180px}
+.item input[type="checkbox"]{width:22px;height:22px;accent-color:#7657FF;flex:0 0 auto;cursor:pointer}
+.item.done .item-label{color:var(--ink-faint);text-decoration:line-through}
+.star{
+  border:none;background:transparent;font-size:1.35rem;line-height:1;color:#C6CCDD;
+  width:40px;height:40px;border-radius:50%;transition:.2s;flex:0 0 auto;
+}
+.star:hover{transform:scale(1.2)}
+.star.on{color:#F5A623}
+.item-link{
+  text-decoration:none;font-weight:800;font-size:.86rem;color:var(--purple);
+  border:1.5px solid rgba(118,87,255,.4);padding:8px 14px;border-radius:999px;white-space:nowrap;transition:.2s;
+  display:inline-flex;align-items:center;min-height:38px;
+}
+.item-link:hover{background:var(--purple);color:#fff}
+.empty-note{
+  background:var(--card);border:1px dashed var(--line);border-radius:16px;
+  padding:20px;text-align:center;color:var(--ink-soft);font-weight:700;
+}
+
+/* ---------- لوحتي ---------- */
+.dash-grid{display:grid;grid-template-columns:1fr;gap:16px}
+@media(min-width:760px){.dash-grid{grid-template-columns:repeat(3,1fr)}}
+.dash-stat{
+  background:var(--card);backdrop-filter:blur(14px);-webkit-backdrop-filter:blur(14px);
+  border:1px solid var(--line);border-radius:20px;box-shadow:var(--shadow);padding:22px;text-align:center;
+}
+.dash-stat b{display:block;font-size:2rem;font-weight:900;color:var(--purple);line-height:1.25}
+.dash-stat span{font-weight:700;color:var(--ink-soft);font-size:.92rem}
+.dash-list{margin-top:6px}
+.dash-row{
+  display:flex;align-items:center;gap:14px;background:var(--card);border:1px solid var(--line);
+  border-radius:16px;padding:14px 18px;margin-bottom:10px;backdrop-filter:blur(10px);-webkit-backdrop-filter:blur(10px);
+}
+.dash-row .nm{font-weight:800;flex:0 0 auto;min-width:0}
+.dash-row .nm small{display:block;color:var(--ink-faint);font-weight:700;font-size:.8rem}
+.dash-row .pbar{flex:1}
+.dash-row .pct{font-weight:900;color:var(--purple);font-size:.95rem;flex:0 0 auto}
+.fav-item{
+  display:flex;align-items:center;gap:10px;background:var(--card);border:1px solid var(--line);
+  border-radius:14px;padding:11px 16px;margin-bottom:9px;font-weight:700;
+  backdrop-filter:blur(10px);-webkit-backdrop-filter:blur(10px);
+}
+.fav-item .star{margin-inline-start:auto}
+.fav-item small{color:var(--ink-faint);font-weight:700}
+
+/* ---------- التذييل ---------- */
+footer.site{margin-top:56px;border-top:1px solid var(--line);background:var(--card);backdrop-filter:blur(12px);-webkit-backdrop-filter:blur(12px)}
+.footer-in{padding:30px 0;text-align:center}
+.footer-in .fbrand{font-weight:900;font-size:1.15rem}
+.footer-in .fbrand span{color:var(--purple)}
+.footer-in p{color:var(--ink-faint);font-weight:600;font-size:.9rem;margin-top:5px}
+/* ---------- الظهور التدريجي عند التمرير ---------- */
+.reveal{opacity:0;transform:translateY(18px);transition:opacity .6s ease var(--d,0s),transform .6s ease var(--d,0s)}
+.reveal.in{opacity:1;transform:translateY(0)}
+.card.reveal{transition:opacity .6s ease var(--d,0s),transform .6s ease var(--d,0s),box-shadow .25s ease}
+.card.reveal.in:hover{transform:translateY(-4px)}
+
+/* تفاعل الضغط الناعم على الأزرار */
+.open-btn:active,.cta-btn:active,.tab:active,.chip:active,.back-btn:active{transform:scale(.97)}
+.theme-btn:active{transform:scale(.94)}
+
+/* أشرطة التقدم تنمو عند ظهورها */
+.pbar i{animation:barGrow .9s ease both}
+@keyframes barGrow{from{width:0}}
+
+/* ---------- الشريط المتحرك ---------- */
+.marquee{
+  margin-top:38px;overflow:hidden;padding:13px 0;
+  background:var(--card);border-block:1px solid var(--line);
+  backdrop-filter:blur(10px);-webkit-backdrop-filter:blur(10px);
+}
+.marquee-track{display:flex;width:max-content;animation:marqueeMove 30s linear infinite}
+.marquee:hover .marquee-track{animation-play-state:paused}
+.marquee-track span{white-space:nowrap;font-weight:800;font-size:1rem;color:var(--purple);padding-inline:6px}
+@keyframes marqueeMove{from{transform:translateX(0)}to{transform:translateX(50%)}}
+
+/* ---------- حاسبة المعدل ---------- */
+.calc-card{
+  background:var(--card);backdrop-filter:blur(14px);-webkit-backdrop-filter:blur(14px);
+  border:1px solid var(--line);border-radius:20px;box-shadow:var(--shadow);padding:24px;
+}
+.calc-card .chips{margin-bottom:6px}
+.calc-row{display:flex;align-items:center;gap:12px;padding:11px 0;border-bottom:1px dashed var(--line);flex-wrap:wrap}
+.calc-row:last-of-type{border-bottom:none}
+.calc-row .nm{font-weight:800;flex:1 1 150px;min-width:140px}
+.calc-row .nm small{display:block;color:var(--ink-faint);font-weight:700;font-size:.8rem}
+.coef-badge{background:var(--bg-soft);border-radius:999px;padding:5px 13px;font-size:.82rem;font-weight:800;color:var(--ink-soft);white-space:nowrap}
+.coef-badge b{color:var(--purple)}
+.mark-input{
+  width:100px;padding:10px;border:1.5px solid var(--line);border-radius:12px;
+  background:var(--card-solid);color:var(--ink);font-family:inherit;font-weight:800;
+  font-size:1rem;text-align:center;min-height:46px;transition:border-color .2s,box-shadow .2s;
+}
+.mark-input:focus{outline:none;border-color:var(--purple);box-shadow:0 0 0 3px rgba(118,87,255,.18)}
+.mark-input.invalid{border-color:#E5484D;background:rgba(229,72,77,.07)}
+.calc-result{margin-top:20px;background:var(--bg-soft);border-radius:16px;padding:22px;text-align:center}
+.calc-avg{font-size:2.5rem;font-weight:900;color:var(--purple);line-height:1.2}
+.calc-avg small{font-size:1.1rem;color:var(--ink-faint);font-weight:800}
+.grade-chip{display:inline-block;margin-top:8px;background:var(--grad-btn);color:#fff;font-weight:900;padding:6px 20px;border-radius:999px;font-size:1rem}
+.calc-details{margin-top:12px;font-weight:700;color:var(--ink-soft)}
+.calc-details b{color:var(--ink)}
+.calc-note{margin-top:6px;font-weight:700;color:var(--ink-faint);font-size:.9rem}
+.calc-warn{margin-top:6px;font-weight:800;color:#E5484D;font-size:.9rem}
+.calc-msg{font-weight:800;color:var(--ink-soft)}
+.clear-btn{
+  margin-top:16px;border:1.5px solid rgba(229,72,77,.5);background:transparent;color:#E5484D;
+  font-weight:900;padding:11px 26px;border-radius:999px;transition:.25s;min-height:46px;width:100%;
+}
+.clear-btn:hover{background:rgba(229,72,77,.08)}
+.clear-btn:active{transform:scale(.97)}
+.calc-cta{
+  display:flex;align-items:center;gap:14px;margin-top:18px;text-decoration:none;
+  background:var(--card);border:1px solid var(--line);border-radius:18px;box-shadow:var(--shadow);
+  padding:18px 20px;backdrop-filter:blur(12px);-webkit-backdrop-filter:blur(12px);
+  transition:transform .25s ease,box-shadow .25s ease;
+}
+.calc-cta:hover{transform:translateY(-2px);box-shadow:var(--shadow-lg)}
+.calc-cta-txt{flex:1;min-width:0}
+.calc-cta-txt b{display:block;font-size:1.08rem}
+.calc-cta-txt small{color:var(--ink-soft);font-weight:700}
+.calc-cta-arrow{font-size:1.4rem;color:var(--purple);font-weight:900;flex:0 0 auto}
+
+/* ---------- حاسبة المعدل — الأطوار الثلاثة ---------- */
+.calc-fields{display:flex;gap:8px;flex-wrap:wrap;align-items:flex-end}
+.fld{display:flex;flex-direction:column;gap:3px}
+.fld>span{font-size:.74rem;font-weight:800;color:var(--ink-faint);text-align:center;white-space:nowrap}
+.fld .mark-input{width:84px;padding:9px 6px}
+.calc-mark{font-weight:900;color:var(--purple);font-size:.98rem;white-space:nowrap;margin-inline-start:auto;text-align:end}
+.calc-mark small{display:block;font-size:.74rem;color:var(--ink-faint);font-weight:700}
+.calc-stage-note{font-weight:700;color:var(--ink-soft);font-size:.92rem;margin:2px 0 12px}
+.calc-formula{margin-top:14px;font-weight:700;color:var(--ink-faint);font-size:.88rem;line-height:1.8}
+.calc-subhead{font-size:1.02rem;font-weight:900;margin:18px 0 4px}
+.pending-row{opacity:.85}
+.pending-tag{display:inline-block;background:var(--bg-soft);border:1px dashed var(--line);border-radius:999px;padding:5px 14px;font-size:.82rem;font-weight:800;color:var(--ink-soft)}
+
+@media (prefers-reduced-motion: reduce){
+  html{scroll-behavior:auto}
+  .card,.open-btn,.cta-btn,.theme-btn,.star{transition:none}
+  .hero,.float-shape,.marquee-track,.pbar i{animation:none}
+  .reveal{opacity:1;transform:none;transition:none}
+}
+</style>
+</head>
+<body>
+
+<!-- ================= الترويسة ================= -->
+<header class="site">
+  <div class="wrap header-in">
+    <a class="brand" href="#top" aria-label="STUDORA DZ — الرئيسية">
+      <span class="brand-mark">S</span>
+      <span>
+        <span class="brand-name">STUDORA <span>DZ</span></span><br>
+        <span class="brand-tag">اختبارات ودروس المنهاج الجزائري — ابتدائي، متوسط، ثانوي</span>
+      </span>
+    </a>
+    <nav class="main-nav" aria-label="التنقل الرئيسي">
+      <a href="#top" class="active">الرئيسية</a>
+      <a href="#subjects">المواد</a>
+      <a href="#dashboard">لوحتي</a>
+      <a href="#calculator">حاسبة المعدل</a>
+    </nav>
+    <button class="theme-btn" id="themeBtn" type="button" aria-label="تبديل الوضع الليلي والنهاري">
+      <svg class="icon-moon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><path d="M21 12.8A9 9 0 1 1 11.2 3 7 7 0 0 0 21 12.8z"/></svg>
+      <svg class="icon-sun" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><circle cx="12" cy="12" r="4"/><path d="M12 2v2M12 20v2M4.9 4.9l1.4 1.4M17.7 17.7l1.4 1.4M2 12h2M20 12h2M4.9 19.1l1.4-1.4M17.7 6.3l1.4-1.4"/></svg>
+    </button>
+  </div>
+</header>
+
+<!-- ================= القسم الترحيبي + البحث ================= -->
+<div class="hero" id="top">
+  <span class="float-shape fs1" aria-hidden="true"></span>
+  <span class="float-shape fs2" aria-hidden="true"></span>
+  <span class="float-shape fs3" aria-hidden="true"></span>
+  <div class="wrap hero-in">
+    <span class="hero-badge reveal">منصة المنهاج الجزائري</span>
+    <h1 class="reveal" style="--d:.08s">تعلّم بثقة… واختبر نفسك بنماذج حقيقية مع الحلول</h1>
+    <p class="lead reveal" style="--d:.16s">اختبارات ورقية مع التصحيح، دروس مشروحة وملخصات مرتّبة حسب الطور والسنة والمادة — كل المحتوى المنشور على STUDORA DZ في واجهة جديدة أسرع وأجمل.</p>
+    <a class="cta-btn reveal" style="--d:.24s" href="#subjects">ابدأ التعلم الآن
+      <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"><path d="M12 5v14M5 12l7 7 7-7"/></svg>
+    </a>
+    <div class="search-box reveal" style="--d:.32s">
+      <div class="search-field">
+        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round"><circle cx="11" cy="11" r="7"/><path d="M21 21l-4.3-4.3"/></svg>
+        <input type="search" id="searchInput" placeholder="ابحث عن مادة أو درس أو ملخص… مثل: فيزياء، التغذية، الماء" aria-label="بحث ذكي في المواد والدروس والملخصات" autocomplete="off">
+      </div>
+      <div class="search-results" id="searchResults" role="listbox" aria-label="نتائج البحث"></div>
+    </div>
+  </div>
+</div>
+
+<!-- ================= الإحصائيات الحقيقية ================= -->
+<div class="wrap">
+  <div class="stats" aria-label="إحصائيات المحتوى">
+    <div class="stat reveal"><b data-count="310">310</b><span>اختبارًا ورقيًا للابتدائي (على 10)</span></div>
+    <div class="stat reveal" style="--d:.08s"><b data-count="93">93</b><span>درسًا للطور الابتدائي — الفصل الأول</span></div>
+    <div class="stat reveal" style="--d:.16s"><b data-count="57">57</b><span>نموذجًا مصوّرًا للطور المتوسط</span></div>
+    <div class="stat reveal" style="--d:.24s"><b data-count="13">13</b><span>ملخصًا في فيزياء السنة الأولى ثانوي</span></div>
+  </div>
+</div>
+
+<!-- ================= الشريط المتحرك ================= -->
+<div class="marquee reveal" aria-hidden="true">
+  <div class="marquee-track">
+    <span>اختبارات • دروس • ملخصات • مراجعة • نماذج مع الحلول • اختبارات • دروس • ملخصات • مراجعة • نماذج مع الحلول • اختبارات • دروس • ملخصات • مراجعة • نماذج مع الحلول •&nbsp;</span>
+    <span>اختبارات • دروس • ملخصات • مراجعة • نماذج مع الحلول • اختبارات • دروس • ملخصات • مراجعة • نماذج مع الحلول • اختبارات • دروس • ملخصات • مراجعة • نماذج مع الحلول •&nbsp;</span>
+  </div>
+</div>
+
+<!-- ================= المواد ================= -->
+<section class="block" id="subjects">
+  <div class="wrap">
+    <div class="sec-head reveal">
+      <h2>تصفّح المواد الدراسية</h2>
+      <p>اختر الطور والسنة، ثم افتح أي مادة لعرض نماذجها ودروسها وملخصاتها الحقيقية.</p>
+    </div>
+
+    <!-- العرض الرئيسي: التبويبات والبطاقات -->
+    <div id="browseView">
+      <div class="tabs" role="tablist" aria-label="الأطوار الدراسية">
+        <button class="tab active" type="button" data-level="p" role="tab">الطور الابتدائي</button>
+        <button class="tab" type="button" data-level="m" role="tab">الطور المتوسط</button>
+        <button class="tab" type="button" data-level="s" role="tab">الطور الثانوي</button>
+      </div>
+      <div class="chips" id="yearChips" aria-label="السنوات الدراسية"></div>
+      <div class="grid" id="cardsGrid"></div>
+    </div>
+
+    <!-- عرض تفاصيل مادة واحدة -->
+    <div class="detail" id="detailView" aria-live="polite"></div>
+  </div>
+</section>
+
+<!-- ================= لوحتي ================= -->
+<section class="block" id="dashboard">
+  <div class="wrap">
+    <div class="sec-head reveal">
+      <h2>لوحتي</h2>
+      <p>تقدّمك ومفضلتك محفوظة على هذا الجهاز — علّم أي عنصر كمكتمل من صفحة مادته وستجده هنا.</p>
+    </div>
+    <div class="dash-grid">
+      <div class="dash-stat reveal"><b id="dashPoints">0</b><span>نقطة إنجاز (10 نقاط لكل عنصر مكتمل)</span></div>
+      <div class="dash-stat reveal" style="--d:.08s"><b id="dashDone">0</b><span>عنصرًا أكملته حتى الآن</span></div>
+      <div class="dash-stat reveal" style="--d:.16s"><b id="dashFavs">0</b><span>عنصرًا في المفضلة</span></div>
+    </div>
+    <h3 class="group-title reveal">تقدّمك حسب المادة</h3>
+    <div class="dash-list" id="dashProgress"></div>
+    <h3 class="group-title reveal">المفضلة</h3>
+    <div id="dashFavList"></div>
+    <a class="calc-cta reveal" href="#calculator">
+      <span class="calc-cta-txt"><b>حاسبة المعدل</b><small>احسب معدّلك الفصلي فورًا بمعاملات موادّك — لجميع الأطوار</small></span>
+      <span class="calc-cta-arrow" aria-hidden="true">←</span>
+    </a>
+  </div>
+</section>
+
+<!-- ================= حاسبة المعدل ================= -->
+<section class="block" id="calculator">
+  <div class="wrap">
+    <div class="sec-head reveal">
+      <h2>حاسبة المعدل</h2>
+      <p>لجميع الأطوار: اختر الطور والسنة (والشعبة في الثانوي)، أدخل علاماتك، وسيظهر معدّلك الفصلي فورًا — بمعاملات موادّك الرسمية وبحساب علامة كل مادة من التقويم والفرض والاختبار.</p>
+    </div>
+    <div class="calc-card reveal">
+      <div class="tabs" id="calcStageTabs" role="tablist" aria-label="الأطوار الدراسية">
+        <button class="tab" type="button" data-stage="p" role="tab">الطور الابتدائي</button>
+        <button class="tab active" type="button" data-stage="m" role="tab">الطور المتوسط</button>
+        <button class="tab" type="button" data-stage="s" role="tab">الطور الثانوي</button>
+      </div>
+      <div class="chips" id="calcYearChips" aria-label="اختيار السنة الدراسية"></div>
+      <div class="chips" id="calcStreamChips" aria-label="اختيار الشعبة" style="display:none"></div>
+      <p class="calc-stage-note" id="calcStageNote"></p>
+      <div id="calcRows"></div>
+      <div id="calcBonus"></div>
+      <div class="calc-result" id="calcResult" aria-live="polite"></div>
+      <button class="clear-btn" type="button" id="calcClear">مسح العلامات</button>
+      <p class="calc-formula" id="calcFormulaNote"></p>
+    </div>
+  </div>
+</section>
+
+<!-- ================= التذييل ================= -->
+<footer class="site">
+  <div class="wrap footer-in">
+    <div class="fbrand">STUDORA <span>DZ</span></div>
+    <p>اختبارات ودروس المنهاج الجزائري — ابتدائي، متوسط، ثانوي · كل النماذج مرفقة بالتصحيح</p>
+    <p>هذه معاينة للتصميم الجديد — المحتوى الكامل يفتح من روابط المواد إلى الموقع الحالي.</p>
+  </div>
+</footer>
+
+<script>
+/* ============================================================
+   البيانات الحقيقية — مستخرجة من الملف الرئيسي (34) للموقع
+   والصفحات الإضافية المنشورة، دون أي أرقام مخترعة.
+   ============================================================ */
+var BASE = "https://moadmo220-alt.github.io/daftar-ikhtibarati/";
+function liveFile(f){ return BASE + encodeURIComponent(f); }
+var MAIN   = liveFile("ملف الموقع — STUDORA DZ (34).html");
+var P_SCI2 = liveFile("نماذج-إضافية.html");      /* علوم 2AM: ‏25 نموذجًا */
+var P_MATH = liveFile("نماذج-رياضيات.html");     /* رياضيات 3AM + 4AM */
+var P_HG4  = liveFile("نماذج-تاريخ-جغرافيا.html");/* تاريخ وجغرافيا 4AM: نموذج واحد */
+var P_SUM4 = liveFile("ملخصات-علوم-4ام.html");   /* ملخص علوم 4AM: ‏16 صفحة */
+var P_PHY2 = liveFile("نماذج-فيزياء.html");      /* فيزياء 2AM: ‏18 نموذجًا */
+
+/* أيقونات المواد (SVG) */
+var ICONS = {
+  math:'<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><rect x="4" y="2" width="16" height="20" rx="2"/><path d="M8 6h8M8 11h.01M12 11h.01M16 11h.01M8 15h.01M12 15h.01M16 15h.01M8 19h.01M12 19h.01M16 19h.01"/></svg>',
+  ar:'<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M4 19.5A2.5 2.5 0 0 1 6.5 17H20V2H6.5A2.5 2.5 0 0 0 4 4.5v15z"/><path d="M4 19.5A2.5 2.5 0 0 0 6.5 22H20v-5"/></svg>',
+  fr:'<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M5 8h9M8 5v3c0 3-2 6-4.5 7.5M6.5 11c1 2.5 3.5 5 6.5 6M13 21l4-9 4 9M14.5 17.5h5"/></svg>',
+  en:'<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="10"/><path d="M2 12h20M12 2a15.3 15.3 0 0 1 0 20 15.3 15.3 0 0 1 0-20z"/></svg>',
+  sci:'<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M9 3h6M10 3v6L4.5 19a2 2 0 0 0 1.8 3h11.4a2 2 0 0 0 1.8-3L14 9V3"/><path d="M7 15h10"/></svg>',
+  phy:'<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><circle cx="12" cy="12" r="1.6"/><ellipse cx="12" cy="12" rx="10" ry="4"/><ellipse cx="12" cy="12" rx="10" ry="4" transform="rotate(60 12 12)"/><ellipse cx="12" cy="12" rx="10" ry="4" transform="rotate(120 12 12)"/></svg>',
+  his:'<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><circle cx="12" cy="12" r="9"/><path d="M12 7v5l3 3"/></svg>',
+  geo:'<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M9 4L3 6v14l6-2 6 2 6-2V4l-6 2-6-2z"/><path d="M9 4v14M15 6v14"/></svg>',
+  isl:'<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M20 13.5A8.5 8.5 0 1 1 10.5 4 6.8 6.8 0 0 0 20 13.5z"/><path d="M18.5 3.5l.6 1.7 1.7.6-1.7.6-.6 1.7-.6-1.7-1.7-.6 1.7-.6z"/></svg>',
+  civ:'<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 3l8 4H4l8-4z"/><path d="M5 21v-9M9.5 21v-9M14.5 21v-9M19 21v-9M3 21h18"/></svg>',
+  info:'<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="2" y="4" width="20" height="13" rx="2"/><path d="M8 21h8M12 17v4"/></svg>',
+  scip:'<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 22c5-2 8-6.5 8-12V5l-8-3-8 3v5c0 5.5 3 10 8 12z"/><path d="M12 8v6M9 11h6"/></svg>'
+};
+var DESC = {
+  math:"تمارين ووضعيات إدماجية للفصل الأول مع الحلول المفصّلة وشبكات التقويم.",
+  ar:"نصوص ووضعيات إدماجية مع التصحيح النموذجي وسلّم التنقيط الرسمي.",
+  fr:"نصوص وتمارين في اللغة الفرنسية مع التصحيح وشبكة التقويم.",
+  en:"نصوص قراءة وتمارين في اللغة الإنجليزية مع الحلول.",
+  sci:"تجارب وملاحظات واستنتاجات علمية مع التصحيح المفصّل.",
+  phy:"قوانين وتطبيقات وحسابات بالوحدات مع الحلول خطوة بخطوة.",
+  his:"أحداث وشخصيات وتواريخ مدعومة بالسندات مع التصحيح.",
+  geo:"خرائط ومعطيات جغرافية موظّفة في وضعيات مع التصحيح.",
+  isl:"دروس وقيم شرعية مدعومة بالآيات والأحاديث مع التصحيح.",
+  civ:"مفاهيم المواطنة والمؤسسات مع وضعيات وتصحيحها.",
+  info:"مفاهيم الحاسوب والخوارزميات الأساسية مع التصحيح.",
+  scip:"أنشطة علمية وتكنولوجية تطبيقية مع التصحيح."
+};
+
+/* ---------- بناء قائمة المواد ---------- */
+var SUBJECTS = [];   /* {key, level, year, sid, name, coef, tests, lessons, testLink, extras:[{label,link}]} */
+function addSubj(s){ SUBJECTS.push(s); }
+
+/* الابتدائي: 10 نماذج + 3 دروس لكل مادة-سنة (المجموع: 310 اختبارات، 93 درسًا) */
+var P_YEARS = [
+  {y:1, name:"السنة الأولى ابتدائي", subs:[["ar","اللغة العربية"],["math","الرياضيات"],["isl","التربية الإسلامية"],["civ","التربية المدنية"]]},
+  {y:2, name:"السنة الثانية ابتدائي", subs:[["ar","اللغة العربية"],["math","الرياضيات"],["isl","التربية الإسلامية"],["civ","التربية المدنية"]]},
+  {y:3, name:"السنة الثالثة ابتدائي", subs:[["ar","اللغة العربية"],["math","الرياضيات"],["en","اللغة الإنجليزية"],["scip","التربية العلمية والتكنولوجية"],["isl","التربية الإسلامية"],["his","التاريخ والجغرافيا"],["civ","التربية المدنية"]]},
+  {y:4, name:"السنة الرابعة ابتدائي", subs:[["ar","اللغة العربية"],["math","الرياضيات"],["fr","اللغة الفرنسية"],["en","اللغة الإنجليزية"],["scip","التربية العلمية والتكنولوجية"],["isl","التربية الإسلامية"],["civ","التربية المدنية"],["his","التاريخ والجغرافيا"]]},
+  {y:5, name:"السنة الخامسة ابتدائي", subs:[["ar","اللغة العربية"],["math","الرياضيات"],["fr","اللغة الفرنسية"],["en","اللغة الإنجليزية"],["scip","التربية العلمية والتكنولوجية"],["isl","التربية الإسلامية"],["civ","التربية المدنية"],["his","التاريخ والجغرافيا"]]}
+];
+P_YEARS.forEach(function(Y){
+  Y.subs.forEach(function(pr){
+    addSubj({ key:"p"+Y.y+"-"+pr[0], level:"p", year:Y.name, ynum:Y.y, sid:pr[0], name:pr[1],
+      coef:"1", tests:10, lessons:3, testLink:MAIN, extras:[] });
+  });
+});
+
+/* المتوسط: الأسماء والمعاملات من جداول الملف الرئيسي (SUBJ12 / SUBJ3 / M4_SUBJECTS) */
+function mSubj(y, yname, sid, name, coef, tests, testLink, extras){
+  addSubj({ key:"m"+y+"-"+sid, level:"m", year:yname, ynum:y, sid:sid, name:name,
+    coef:coef, tests:tests, lessons:0, testLink:testLink||MAIN, extras:extras||[] });
+}
+/* الأولى متوسط */
+mSubj(1,"السنة الأولى متوسط","math","الرياضيات","2",1);
+mSubj(1,"السنة الأولى متوسط","ar","اللغة العربية","3",0);
+mSubj(1,"السنة الأولى متوسط","fr","اللغة الفرنسية","1",0);
+mSubj(1,"السنة الأولى متوسط","en","اللغة الإنجليزية","1",0);
+mSubj(1,"السنة الأولى متوسط","isl","التربية الإسلامية","1",0);
+mSubj(1,"السنة الأولى متوسط","civ","التربية المدنية","1",0);
+mSubj(1,"السنة الأولى متوسط","his","التاريخ","2 — مشترك مع الجغرافيا",0);
+mSubj(1,"السنة الأولى متوسط","geo","الجغرافيا","2 — مشترك مع التاريخ",0);
+mSubj(1,"السنة الأولى متوسط","sci","علوم الطبيعة والحياة","1",0);
+mSubj(1,"السنة الأولى متوسط","phy","العلوم الفيزيائية والتكنولوجيا","1",0);
+mSubj(1,"السنة الأولى متوسط","info","الإعلام الآلي","1",0);
+/* الثانية متوسط — الفيزياء 18 نموذجًا والعلوم 25 نموذجًا في الصفحات الإضافية */
+mSubj(2,"السنة الثانية متوسط","math","الرياضيات","3",1);
+mSubj(2,"السنة الثانية متوسط","ar","اللغة العربية","3",0);
+mSubj(2,"السنة الثانية متوسط","fr","اللغة الفرنسية","2",1);
+mSubj(2,"السنة الثانية متوسط","en","اللغة الإنجليزية","2",0);
+mSubj(2,"السنة الثانية متوسط","isl","التربية الإسلامية","1",0);
+mSubj(2,"السنة الثانية متوسط","civ","التربية المدنية","1",0);
+mSubj(2,"السنة الثانية متوسط","his","التاريخ","2 — مشترك مع الجغرافيا",0);
+mSubj(2,"السنة الثانية متوسط","geo","الجغرافيا","2 — مشترك مع التاريخ",0);
+mSubj(2,"السنة الثانية متوسط","sci","علوم الطبيعة والحياة","1",25,P_SCI2,[{label:"7 نماذج أخرى في الملف الرئيسي", link:MAIN}]);
+mSubj(2,"السنة الثانية متوسط","phy","العلوم الفيزيائية والتكنولوجيا","2",18,P_PHY2);
+mSubj(2,"السنة الثانية متوسط","info","الإعلام الآلي","1",0);
+/* الثالثة متوسط */
+mSubj(3,"السنة الثالثة متوسط","math","الرياضيات","3",1,MAIN,[{label:"نماذج إضافية — رياضيات الثالثة والرابعة متوسط", link:P_MATH}]);
+mSubj(3,"السنة الثالثة متوسط","ar","اللغة العربية","3",0);
+mSubj(3,"السنة الثالثة متوسط","fr","اللغة الفرنسية","2",0);
+mSubj(3,"السنة الثالثة متوسط","en","اللغة الإنجليزية","2",0);
+mSubj(3,"السنة الثالثة متوسط","isl","التربية الإسلامية","1",0);
+mSubj(3,"السنة الثالثة متوسط","civ","التربية المدنية","1",0);
+mSubj(3,"السنة الثالثة متوسط","his","التاريخ","2 — مشترك مع الجغرافيا",0);
+mSubj(3,"السنة الثالثة متوسط","geo","الجغرافيا","2 — مشترك مع التاريخ",0);
+mSubj(3,"السنة الثالثة متوسط","sci","علوم الطبيعة والحياة","2",0);
+mSubj(3,"السنة الثالثة متوسط","phy","العلوم الفيزيائية والتكنولوجيا","2",0);
+mSubj(3,"السنة الثالثة متوسط","info","الإعلام الآلي","1",0);
+/* الرابعة متوسط */
+mSubj(4,"السنة الرابعة متوسط","ar","اللغة العربية","5",0);
+mSubj(4,"السنة الرابعة متوسط","math","الرياضيات","4",2,MAIN,[{label:"نماذج إضافية — رياضيات الثالثة والرابعة متوسط", link:P_MATH}]);
+mSubj(4,"السنة الرابعة متوسط","fr","اللغة الفرنسية","3",0);
+mSubj(4,"السنة الرابعة متوسط","his","التاريخ","3 — مشترك مع الجغرافيا",1,P_HG4);
+mSubj(4,"السنة الرابعة متوسط","geo","الجغرافيا","3 — مشترك مع التاريخ",1,P_HG4);
+mSubj(4,"السنة الرابعة متوسط","sci","علوم الطبيعة والحياة","2",0,MAIN,[{label:"ملخص المقطع الأول — التغذية عند الإنسان (16 صفحة)", link:P_SUM4}]);
+mSubj(4,"السنة الرابعة متوسط","phy","العلوم الفيزيائية والتكنولوجيا","2",0,MAIN,[{label:"الدليل الشامل لمراجعة الأمن الكهربائي المنزلي (11 صفحة)", link:MAIN}]);
+mSubj(4,"السنة الرابعة متوسط","en","اللغة الإنجليزية","2",0);
+mSubj(4,"السنة الرابعة متوسط","isl","التربية الإسلامية","2",0);
+mSubj(4,"السنة الرابعة متوسط","civ","التربية المدنية","1",0);
+mSubj(4,"السنة الرابعة متوسط","info","الإعلام الآلي","0 — فصلي فقط، لا يُمتحن في BEM",0);
+
+/* الثانوي: ملخصات فيزياء الأولى ثانوي (13 ملخصًا نصيًا من الملف الرئيسي) */
+var S_PHY_SUMMARIES = [
+  "النشاط 1: دورة الماء في الطبيعة",
+  "النشاط 2: البحث عن صفاء الماء — الإبانة والترشيح",
+  "النشاط 3: أيّ ماء صالح للشرب؟",
+  "النشاط 4: من أجل ماء نقي — التقطير",
+  "النشاط 5: كيف نكشف عن الماء النقي؟",
+  "النشاط 6: هل يحتوي الماء على غازات؟",
+  "النشاط 7: ماذا يوجد بالمحلول المائي؟",
+  "النشاط 8: الكشف عن الشوارد وتصنيف المياه المعدنية",
+  "النشاط 9: لماذا الترسبات الكلسية؟ — عسر الماء",
+  "النشاط 10: الـ pH في المحاليل",
+  "النشاط 1: وجود الهواء وتنوّعه وتركيب الغلاف الجوي",
+  "النشاط 2: الضغط الجوي — تجربة توريشيلي وكتلة لتر من الهواء",
+  "النشاط 4: الاحتراق في الهواء وأكسدة المعادن"
+];
+addSubj({ key:"s1-phy", level:"s", year:"السنة الأولى ثانوي", ynum:1, sid:"phy",
+  name:"العلوم الفيزيائية", coef:"حسب الشعبة", tests:0, lessons:0, testLink:MAIN,
+  extras:S_PHY_SUMMARIES.map(function(t){ return {label:"ملخص — " + t, link:MAIN}; }) });
+
+/* ---------- سجلّ العناصر القابلة للتتبّع (للتقدم والمفضلة) ---------- */
+var ITEMS = {};  /* id -> {label, subjKey, link, kind} */
+SUBJECTS.forEach(function(S){
+  var i;
+  for(i=1;i<=S.tests;i++){
+    ITEMS[S.key+"-t"+i] = { label:"النموذج " + i + " — اختبار الفصل الأول مع التصحيح",
+      subjKey:S.key, link:S.testLink, kind:"test" };
+  }
+  for(i=1;i<=S.lessons;i++){
+    ITEMS[S.key+"-l"+i] = { label:"الدرس " + i + " من دروس الفصل الأول",
+      subjKey:S.key, link:MAIN, kind:"lesson" };
+  }
+  S.extras.forEach(function(x, xi){
+    ITEMS[S.key+"-x"+xi] = { label:x.label, subjKey:S.key, link:x.link, kind:"extra" };
+  });
+});
+function subjItems(S){
+  return Object.keys(ITEMS).filter(function(id){ return ITEMS[id].subjKey === S.key; });
+}
+function subjByKey(k){ return SUBJECTS.filter(function(S){ return S.key===k; })[0]; }
+</script>
+
+<script>
+/* ============================================================
+   الحالة المحلية: الوضع الليلي + التقدم والمفضلة
+   (تُحفظ على جهاز المستخدم فقط — localStorage)
+   ============================================================ */
+var LS_THEME = "studora-preview-theme";
+var LS_STATE = "studora-preview-state-v1";
+var state = { done:{}, fav:{} };
+try{
+  var raw = localStorage.getItem(LS_STATE);
+  if(raw){ var p = JSON.parse(raw); if(p && p.done && p.fav) state = p; }
+}catch(e){}
+function saveState(){ try{ localStorage.setItem(LS_STATE, JSON.stringify(state)); }catch(e){} }
+
+/* الوضع الليلي / النهاري */
+function applyTheme(t){
+  document.documentElement.setAttribute("data-theme", t);
+  try{ localStorage.setItem(LS_THEME, t); }catch(e){}
+}
+(function initTheme(){
+  var t = "light";
+  try{ t = localStorage.getItem(LS_THEME) || "light"; }catch(e){}
+  applyTheme(t === "dark" ? "dark" : "light");
+})();
+document.getElementById("themeBtn").addEventListener("click", function(){
+  var cur = document.documentElement.getAttribute("data-theme");
+  applyTheme(cur === "dark" ? "light" : "dark");
+});
+
+/* ---------- الحركة: الظهور التدريجي + عدّادات الإحصائيات ---------- */
+var reduceMotion = false;
+try{ reduceMotion = window.matchMedia("(prefers-reduced-motion: reduce)").matches; }catch(e){}
+var revealIO = null;
+if(!reduceMotion && "IntersectionObserver" in window){
+  revealIO = new IntersectionObserver(function(entries){
+    entries.forEach(function(en){
+      if(en.isIntersecting){ en.target.classList.add("in"); revealIO.unobserve(en.target); }
+    });
+  }, { threshold:0.1, rootMargin:"0px 0px -5% 0px" });
+}
+/* لا توجد شبكة أمان تكشف كل العناصر عند التحميل: عنصر الظهور التدريجي
+   يُكشف فقط عندما يدخل فعليًا في نافذة العرض (IntersectionObserver أعلاه)،
+   وإلا بقيت البطاقات والإحصائيات أسفل الشاشة مخفية حتى التمرير إليها.
+   عند غياب IntersectionObserver أو تفعيل تقليل الحركة، يكشفها
+   watchReveals فورًا — فلا يبقى أي عنصر مخفيًا أبدًا. */
+/* والكشف الفوري عند وصول التركيز بالكيبورد إلى عنصر داخل بطاقة مخفية */
+document.addEventListener("focusin", function(e){
+  var t = e.target;
+  while(t && t !== document.body){
+    if(t.classList && t.classList.contains("reveal")){ t.classList.add("in"); break; }
+    t = t.parentNode;
+  }
+});
+function watchReveals(scope){
+  var els = (scope || document).querySelectorAll(".reveal");
+  for(var i=0;i<els.length;i++){
+    if(els[i].classList.contains("in")) continue;
+    if(revealIO) revealIO.observe(els[i]); else els[i].classList.add("in");
+  }
+}
+function countUp(el, target){
+  if(reduceMotion){ el.textContent = target; return; }
+  var start = null, dur = 1300;
+  function step(ts){
+    if(!start) start = ts;
+    var p = Math.min((ts - start) / dur, 1);
+    var eased = 1 - Math.pow(1 - p, 3);
+    el.textContent = Math.round(target * eased);
+    if(p < 1) requestAnimationFrame(step);
+  }
+  requestAnimationFrame(step);
+}
+(function initStats(){
+  var statsBox = document.querySelector(".stats");
+  if(!statsBox || reduceMotion || !("IntersectionObserver" in window)) return;
+  var nums = statsBox.querySelectorAll("b[data-count]");
+  nums.forEach(function(b){ b.textContent = "0"; });
+  var so = new IntersectionObserver(function(entries){
+    entries.forEach(function(en){
+      if(en.isIntersecting){
+        nums.forEach(function(b){ countUp(b, parseInt(b.getAttribute("data-count"), 10)); });
+        so.disconnect();
+      }
+    });
+  }, { threshold:.35 });
+  so.observe(statsBox);
+})();
+
+/* ---------- أدوات العرض ---------- */
+function $(id){ return document.getElementById(id); }
+function esc(s){ return s.replace(/&/g,"&amp;").replace(/</g,"&lt;"); }
+function subjProgress(S){
+  var ids = subjItems(S);
+  if(!ids.length) return null;
+  var d = ids.filter(function(id){ return state.done[id]; }).length;
+  return { done:d, total:ids.length, pct:Math.round(d/ids.length*100) };
+}
+
+/* ---------- تبويبات الأطوار والسنوات والبطاقات ---------- */
+var curLevel = "p", curYear = 1;
+var YEARS = {
+  p:[1,2,3,4,5].map(function(n){ return { n:n, label:["الأولى","الثانية","الثالثة","الرابعة","الخامسة"][n-1] + " ابتدائي" }; }),
+  m:[1,2,3,4].map(function(n){ return { n:n, label:["الأولى","الثانية","الثالثة","الرابعة"][n-1] + " متوسط" }; }),
+  s:[{ n:1, label:"الأولى ثانوي" }]
+};
+function renderChips(){
+  var box = $("yearChips"); box.innerHTML = "";
+  YEARS[curLevel].forEach(function(Y){
+    var b = document.createElement("button");
+    b.type = "button"; b.className = "chip" + (Y.n === curYear ? " active" : "");
+    b.textContent = "السنة " + Y.label;
+    b.addEventListener("click", function(){ curYear = Y.n; renderChips(); renderCards(); });
+    box.appendChild(b);
+  });
+}
+function renderCards(){
+  var grid = $("cardsGrid"); grid.innerHTML = "";
+  SUBJECTS.filter(function(S){ return S.level === curLevel && S.ynum === curYear; })
+  .forEach(function(S, idx){
+    var card = document.createElement("article"); card.className = "card reveal";
+    card.style.setProperty("--d", (Math.min(idx, 6) * 0.07) + "s");
+    var pr = subjProgress(S);
+    var meta = "";
+    if(S.tests)   meta += '<span><b>' + S.tests + '</b> ' + (S.tests === 1 ? "نموذج" : "نموذجًا") + '</span>';
+    if(S.lessons) meta += '<span><b>' + S.lessons + '</b> دروس</span>';
+    if(S.extras.length) meta += '<span><b>' + S.extras.length + '</b> ' + (S.level === "s" ? "ملخصًا" : "عنصرًا إضافيًا") + '</span>';
+    if(!S.tests && !S.extras.length) meta += '<span>لا نماذج منشورة بعد</span>';
+    meta += '<span>المعامل: <b>' + esc(S.coef) + '</b></span>';
+    card.innerHTML =
+      '<div class="card-top"><span class="card-ico">' + (ICONS[S.sid] || ICONS.ar) + '</span>' +
+      '<span><h3>' + esc(S.name) + '</h3><span class="year">' + esc(S.year) + '</span></span></div>' +
+      '<p class="desc">' + esc(DESC[S.sid] || "") + '</p>' +
+      '<div class="meta">' + meta + '</div>' +
+      (pr ? '<div><div class="pbar"><i style="width:' + pr.pct + '%"></i></div>' +
+            '<span class="pbar-txt">أنجزت ' + pr.done + ' من ' + pr.total + ' عناصر (' + pr.pct + '٪)</span></div>' : '') +
+      '<button class="open-btn" type="button">استعراض المادة</button>';
+    card.querySelector(".open-btn").addEventListener("click", function(){ openSubject(S.key); });
+    grid.appendChild(card);
+  });
+  watchReveals(grid);
+}
+document.querySelectorAll("#browseView .tab").forEach(function(t){
+  t.addEventListener("click", function(){
+    document.querySelectorAll("#browseView .tab").forEach(function(x){ x.classList.remove("active"); });
+    t.classList.add("active");
+    curLevel = t.getAttribute("data-level"); curYear = 1;
+    closeDetail(); renderChips(); renderCards();
+  });
+});
+
+/* ---------- صفحة تفاصيل المادة ---------- */
+function itemRow(id){
+  var it = ITEMS[id];
+  var row = document.createElement("div");
+  row.className = "item" + (state.done[id] ? " done" : "");
+  row.innerHTML =
+    '<label><input type="checkbox" ' + (state.done[id] ? "checked" : "") + ' aria-label="تحديد كمكتمل: ' + esc(it.label) + '">' +
+    '<span class="item-label">' + esc(it.label) + '</span></label>' +
+    '<button class="star' + (state.fav[id] ? " on" : "") + '" type="button" aria-label="إضافة إلى المفضلة">★</button>' +
+    '<a class="item-link" href="' + it.link + '" target="_blank" rel="noopener">فتح في الموقع</a>';
+  row.querySelector("input").addEventListener("change", function(ev){
+    if(ev.target.checked) state.done[id] = true; else delete state.done[id];
+    saveState(); row.classList.toggle("done", !!state.done[id]); renderDashboard(); renderCards();
+    /* تحديث شريط تقدم صفحة التفاصيل المفتوحة فورًا */
+    var dp = $("detailProg"), S = subjByKey(it.subjKey);
+    if(dp && S){
+      var pr = subjProgress(S);
+      if(pr) dp.innerHTML = '<div class="pbar"><i style="width:' + pr.pct + '%"></i></div>' +
+        '<span class="pbar-txt">تقدّمك في هذه المادة: ' + pr.done + ' من ' + pr.total + ' (' + pr.pct + '٪)</span>';
+    }
+  });
+  row.querySelector(".star").addEventListener("click", function(ev){
+    if(state.fav[id]) delete state.fav[id]; else state.fav[id] = true;
+    saveState(); ev.target.classList.toggle("on", !!state.fav[id]); renderDashboard();
+  });
+  return row;
+}
+function openSubject(key){
+  var S = subjByKey(key); if(!S) return;
+  var dv = $("detailView");
+  $("browseView").style.display = "none";
+  dv.classList.add("open");
+  var pr = subjProgress(S);
+  var html =
+    '<button class="back-btn" type="button" id="backBtn">→ عودة إلى المواد</button>' +
+    '<div class="detail-head"><h2>' + esc(S.name) + ' — ' + esc(S.year) + '</h2>' +
+    '<p style="color:var(--ink-soft);font-weight:600;margin-top:6px">' + esc(DESC[S.sid] || "") +
+    ' · المعامل: <b>' + esc(S.coef) + '</b>' +
+    (S.level === "p" ? ' · التقييم على 10' : '') + '</p>' +
+    (pr ? '<div style="margin-top:14px" id="detailProg"><div class="pbar"><i style="width:' + pr.pct + '%"></i></div>' +
+          '<span class="pbar-txt">تقدّمك في هذه المادة: ' + pr.done + ' من ' + pr.total + ' (' + pr.pct + '٪)</span></div>' : '') +
+    '</div><div id="detailGroups"></div>';
+  dv.innerHTML = html;
+  $("backBtn").addEventListener("click", closeDetail);
+  var groups = $("detailGroups");
+  var ids = subjItems(S);
+  var byKind = { test:[], lesson:[], extra:[] };
+  ids.forEach(function(id){ byKind[ITEMS[id].kind].push(id); });
+  var titles = { test:"الاختبارات والنماذج", lesson:"الدروس", extra: S.level === "s" ? "الملخصات" : "ملخصات ومراجعات ونماذج إضافية" };
+  ["test","lesson","extra"].forEach(function(k){
+    if(!byKind[k].length) return;
+    var h = document.createElement("h3"); h.className = "group-title"; h.textContent = titles[k];
+    groups.appendChild(h);
+    byKind[k].forEach(function(id){ groups.appendChild(itemRow(id)); });
+  });
+  if(!ids.length){
+    var note = document.createElement("div"); note.className = "empty-note";
+    note.innerHTML = 'لا توجد نماذج منشورة بعد في هذه المادة على الموقع الحالي.<br>' +
+      '<a class="item-link" style="margin-top:12px" href="' + MAIN + '" target="_blank" rel="noopener">فتح الموقع الحالي</a>';
+    groups.appendChild(note);
+  }
+  dv.scrollIntoView({ behavior:"smooth", block:"start" });
+}
+function closeDetail(){
+  $("detailView").classList.remove("open");
+  $("detailView").innerHTML = "";
+  $("browseView").style.display = "";
+}
+
+/* ---------- لوحتي ---------- */
+function renderDashboard(){
+  var doneIds = Object.keys(state.done).filter(function(id){ return ITEMS[id]; });
+  var favIds  = Object.keys(state.fav).filter(function(id){ return ITEMS[id]; });
+  $("dashPoints").textContent = doneIds.length * 10;
+  $("dashDone").textContent = doneIds.length;
+  $("dashFavs").textContent = favIds.length;
+
+  var prog = $("dashProgress"); prog.innerHTML = "";
+  var touched = SUBJECTS.filter(function(S){
+    var ids = subjItems(S);
+    return ids.some(function(id){ return state.done[id] || state.fav[id]; });
+  });
+  if(!touched.length){
+    prog.innerHTML = '<div class="empty-note">لم تبدأ بعد — افتح أي مادة وعلّم أول نموذج أو درس كمكتمل، وسيظهر تقدّمك هنا.</div>';
+  }
+  touched.forEach(function(S){
+    var pr = subjProgress(S);
+    var row = document.createElement("div"); row.className = "dash-row";
+    row.innerHTML = '<span class="nm">' + esc(S.name) + '<small>' + esc(S.year) + '</small></span>' +
+      '<span class="pbar"><i style="width:' + pr.pct + '%"></i></span>' +
+      '<span class="pct">' + pr.pct + '٪</span>';
+    prog.appendChild(row);
+  });
+
+  var favBox = $("dashFavList"); favBox.innerHTML = "";
+  if(!favIds.length){
+    favBox.innerHTML = '<div class="empty-note">لا عناصر في المفضلة بعد — اضغط نجمة أي عنصر داخل مادته لحفظه هنا.</div>';
+  }
+  favIds.forEach(function(id){
+    var it = ITEMS[id], S = subjByKey(it.subjKey);
+    var row = document.createElement("div"); row.className = "fav-item";
+    row.innerHTML = '<span>★</span><span>' + esc(it.label) + ' <small>— ' + esc(S.name) + ' · ' + esc(S.year) + '</small></span>' +
+      '<button class="star on" type="button" aria-label="إزالة من المفضلة">★</button>';
+    row.querySelector(".star").addEventListener("click", function(){
+      delete state.fav[id]; saveState(); renderDashboard();
+      var dv = $("detailView");
+      if(dv.classList.contains("open")) openSubject(it.subjKey);
+    });
+    favBox.appendChild(row);
+  });
+}
+
+/* ---------- البحث الذكي ---------- */
+var SEARCH_INDEX = [];
+SUBJECTS.forEach(function(S){
+  SEARCH_INDEX.push({ text:S.name + " " + S.year, label:S.name, sub:S.year + " — مادة دراسية", key:S.key });
+});
+Object.keys(ITEMS).forEach(function(id){
+  var it = ITEMS[id];
+  if(it.kind !== "extra") return;
+  var S = subjByKey(it.subjKey);
+  SEARCH_INDEX.push({ text:it.label + " " + S.name + " " + S.year, label:it.label, sub:S.name + " · " + S.year, key:S.key });
+});
+var sInput = $("searchInput"), sBox = $("searchResults");
+sInput.addEventListener("input", function(){
+  var q = sInput.value.trim();
+  if(q.length < 2){ sBox.classList.remove("open"); sBox.innerHTML = ""; return; }
+  var hits = SEARCH_INDEX.filter(function(e){ return e.text.indexOf(q) > -1; }).slice(0, 8);
+  sBox.innerHTML = "";
+  if(!hits.length){
+    sBox.innerHTML = '<div class="sr-empty">لا نتائج مطابقة لـ «' + esc(q) + '» — جرّب اسم مادة أو كلمة من ملخص.</div>';
+  } else {
+    hits.forEach(function(h){
+      var b = document.createElement("button");
+      b.type = "button"; b.className = "sr-item";
+      b.innerHTML = '<span>' + esc(h.label) + '<small>' + esc(h.sub) + '</small></span>';
+      b.addEventListener("click", function(){
+        sBox.classList.remove("open"); sInput.value = "";
+        document.getElementById("subjects").scrollIntoView({ behavior:"smooth" });
+        setTimeout(function(){ openSubject(h.key); }, 350);
+      });
+      sBox.appendChild(b);
+    });
+  }
+  sBox.classList.add("open");
+});
+document.addEventListener("click", function(e){
+  if(!sBox.contains(e.target) && e.target !== sInput) sBox.classList.remove("open");
+});
+
+/* ============================================================
+   حاسبة المعدل — الأطوار الثلاثة (ابتدائي / متوسط / ثانوي).
+   المعاملات:
+   - الابتدائي: مواد كل سنة كما في بيانات الملف الرئيسي (34) SUBJP،
+     والمعامل 1 لكل مادة.
+   - المتوسط: الإرسال الوزاري 470 — المجاميع 13 / 17 / 18 / 24؛
+     التاريخ والجغرافيا مدخل واحد بمعاملهما المشترك،
+     والإعلام الآلي خارج حساب المعدل.
+   - الثانوي: القرار الوزاري رقم 186 (23 مارس 2006)، الساري المفعول
+     بموجب القرار رقم 36 (9 سبتمبر 2026) الذي ألغى القرار رقم 20؛
+     جداول 3AS من بحث 3as-research-2026-11-23.md، وجداول 1AS و2AS
+     مطابقة لدليل التوجيه المدرسي الوزاري وency-education.
+     ملاحظة: مجموع معاملات جذع مشترك علوم وتكنولوجيا = 29
+     (5+4+4+3+2+2+2+2+2+2+1) كما في raji3dz وdzmadrassa؛
+     الرقم 28 المتداول في بعض الجداول لا يطابق مجموع المعاملات
+     المدرجة، فالقاسم هنا هو مجموع معاملات المواد المحسوبة فعلًا.
+   العلامات تُحفظ على الجهاز فقط (localStorage) بمفتاح مستقل
+   لكل طور/سنة/شعبة.
+   ============================================================ */
+var LS_CALC3 = "studora-preview-calc-v3";
+var calcStore3 = { sel:{ stage:"m", year:1, stream:null }, marks:{} };
+try{
+  var craw3 = localStorage.getItem(LS_CALC3);
+  if(craw3){ var cp3 = JSON.parse(craw3); if(cp3 && cp3.sel && cp3.marks) calcStore3 = cp3; }
+}catch(e){}
+var calcSel = calcStore3.sel;
+if(["p","m","s"].indexOf(calcSel.stage) < 0) calcSel = { stage:"m", year:1, stream:null };
+function calcKey(){ return calcSel.stage + "-" + calcSel.year + (calcSel.stage === "s" ? "-" + (calcSel.stream || "SE") : ""); }
+function saveCalc3(){ try{ localStorage.setItem(LS_CALC3, JSON.stringify(calcStore3)); }catch(e){} }
+function calcMarks(){ var k = calcKey(); if(!calcStore3.marks[k]) calcStore3.marks[k] = {}; return calcStore3.marks[k]; }
+
+/* ---------- جداول الحاسبة ---------- */
+var ORD = ["الأولى","الثانية","الثالثة","الرابعة","الخامسة"];
+/* الابتدائي: [sid, الاسم, أساسية؟ (العربية والرياضيات فقط)] — المعامل 1 للجميع */
+var CALC_PRIMARY = {
+  1:[["ar","اللغة العربية",1],["math","الرياضيات",1],["isl","التربية الإسلامية",0],["civ","التربية المدنية",0]],
+  2:[["ar","اللغة العربية",1],["math","الرياضيات",1],["isl","التربية الإسلامية",0],["civ","التربية المدنية",0]],
+  3:[["ar","اللغة العربية",1],["math","الرياضيات",1],["en","اللغة الإنجليزية",0],["scip","التربية العلمية والتكنولوجية",0],["isl","التربية الإسلامية",0],["hisgeo","التاريخ والجغرافيا",0],["civ","التربية المدنية",0]],
+  4:[["ar","اللغة العربية",1],["math","الرياضيات",1],["fr","اللغة الفرنسية",0],["en","اللغة الإنجليزية",0],["scip","التربية العلمية والتكنولوجية",0],["isl","التربية الإسلامية",0],["civ","التربية المدنية",0],["hisgeo","التاريخ والجغرافيا",0]],
+  5:[["ar","اللغة العربية",1],["math","الرياضيات",1],["fr","اللغة الفرنسية",0],["en","اللغة الإنجليزية",0],["scip","التربية العلمية والتكنولوجية",0],["isl","التربية الإسلامية",0],["civ","التربية المدنية",0],["hisgeo","التاريخ والجغرافيا",0]]
+};
+/* المتوسط والثانوي: [sid, الاسم, المعامل, شفوي؟, أعمال تطبيقية؟] */
+var CALC_MIDDLE = {
+  1:[["ar","اللغة العربية",3],["math","الرياضيات",2],["hisgeo","التاريخ والجغرافيا",2],["fr","اللغة الفرنسية",1],["en","اللغة الإنجليزية",1],["sci","علوم الطبيعة والحياة",1],["phy","العلوم الفيزيائية والتكنولوجيا",1],["isl","التربية الإسلامية",1],["civ","التربية المدنية",1]],
+  2:[["ar","اللغة العربية",3],["math","الرياضيات",3],["fr","اللغة الفرنسية",2],["en","اللغة الإنجليزية",2],["hisgeo","التاريخ والجغرافيا",2],["sci","علوم الطبيعة والحياة",1],["phy","العلوم الفيزيائية والتكنولوجيا",2],["isl","التربية الإسلامية",1],["civ","التربية المدنية",1]],
+  3:[["ar","اللغة العربية",3],["math","الرياضيات",3],["fr","اللغة الفرنسية",2],["en","اللغة الإنجليزية",2],["hisgeo","التاريخ والجغرافيا",2],["sci","علوم الطبيعة والحياة",2],["phy","العلوم الفيزيائية والتكنولوجيا",2],["isl","التربية الإسلامية",1],["civ","التربية المدنية",1]],
+  4:[["ar","اللغة العربية",5],["math","الرياضيات",4],["fr","اللغة الفرنسية",3],["hisgeo","التاريخ والجغرافيا",3],["en","اللغة الإنجليزية",2],["sci","علوم الطبيعة والحياة",2],["phy","العلوم الفيزيائية والتكنولوجيا",2],["isl","التربية الإسلامية",2],["civ","التربية المدنية",1]]
+};
+function S2(sid, name, coef, oral, tp){ return [sid, name, coef, oral ? 1 : 0, tp ? 1 : 0]; }
+var CALC_SECONDARY = {
+  1:[ { id:"TCST", label:"جذع مشترك علوم وتكنولوجيا", subs:[
+      S2("math","الرياضيات",5), S2("phy","الفيزياء والتكنولوجيا",4,0,1),
+      S2("sci","علوم الطبيعة والحياة",4,0,1), S2("ar","اللغة العربية وآدابها",3,1),
+      S2("fr","اللغة الفرنسية",2,1), S2("en","اللغة الإنجليزية",2,1),
+      S2("hisgeo","التاريخ والجغرافيا",2), S2("isl","العلوم الإسلامية",2),
+      S2("info","الإعلام الآلي",2,0,1), S2("tech","التكنولوجيا",2,0,1),
+      S2("pe","التربية البدنية والرياضية",1) ]},
+    { id:"TCL", label:"جذع مشترك آداب", subs:[
+      S2("ar","اللغة العربية وآدابها",5,1), S2("fr","اللغة الفرنسية",3,1),
+      S2("en","اللغة الإنجليزية",3,1), S2("hisgeo","التاريخ والجغرافيا",3),
+      S2("isl","العلوم الإسلامية",2), S2("math","الرياضيات",2),
+      S2("phy","العلوم الفيزيائية",2,0,1), S2("sci","علوم الطبيعة والحياة",2,0,1),
+      S2("info","الإعلام الآلي",1,0,1), S2("pe","التربية البدنية والرياضية",1) ]} ],
+  2:[ { id:"SE", label:"علوم تجريبية", subs:[
+      S2("sci","علوم الطبيعة والحياة",6,0,1), S2("math","الرياضيات",5),
+      S2("phy","العلوم الفيزيائية",5,0,1), S2("ar","اللغة العربية وآدابها",2,1),
+      S2("fr","اللغة الفرنسية",2,1), S2("en","اللغة الإنجليزية",2,1),
+      S2("hisgeo","التاريخ والجغرافيا",2), S2("isl","العلوم الإسلامية",2),
+      S2("pe","التربية البدنية والرياضية",1) ]},
+    { id:"MATH", label:"رياضيات", subs:[
+      S2("math","الرياضيات",7), S2("phy","العلوم الفيزيائية",6,0,1),
+      S2("sci","علوم الطبيعة والحياة",2,0,1), S2("ar","اللغة العربية وآدابها",2,1),
+      S2("fr","اللغة الفرنسية",2,1), S2("en","اللغة الإنجليزية",2,1),
+      S2("hisgeo","التاريخ والجغرافيا",2), S2("isl","العلوم الإسلامية",2),
+      S2("pe","التربية البدنية والرياضية",1) ]},
+    { id:"TM", label:"تقني رياضي", subs:[
+      S2("tech","التكنولوجيا",6,0,1), S2("math","الرياضيات",6),
+      S2("phy","العلوم الفيزيائية",5,0,1), S2("ar","اللغة العربية وآدابها",2,1),
+      S2("fr","اللغة الفرنسية",2,1), S2("en","اللغة الإنجليزية",2,1),
+      S2("hisgeo","التاريخ والجغرافيا",2), S2("isl","العلوم الإسلامية",2),
+      S2("pe","التربية البدنية والرياضية",1) ]},
+    { id:"GE", label:"تسيير واقتصاد", subs:[
+      S2("acc","التسيير المحاسبي والمالي",5,0,1), S2("eco","الاقتصاد والمناجمنت",4),
+      S2("math","الرياضيات",3), S2("hisgeo","التاريخ والجغرافيا",3),
+      S2("ar","اللغة العربية وآدابها",2,1), S2("fr","اللغة الفرنسية",2,1),
+      S2("en","اللغة الإنجليزية",2,1), S2("law","القانون",2),
+      S2("isl","العلوم الإسلامية",2), S2("pe","التربية البدنية والرياضية",1) ]},
+    { id:"LE", label:"لغات أجنبية", subs:[
+      S2("ar","اللغة العربية وآدابها",4,1), S2("fr","اللغة الفرنسية",4,1),
+      S2("en","اللغة الإنجليزية",4,1), S2("l3","اللغة الأجنبية الثالثة",4,1),
+      S2("hisgeo","التاريخ والجغرافيا",4), S2("isl","العلوم الإسلامية",2),
+      S2("math","الرياضيات",2), S2("pe","التربية البدنية والرياضية",1) ],
+      pending:"الفلسفة — قيد التحقق: معاملها غير مؤكد من مصدرين بعد، فلا تُحتسب في المعدل ولا تدخل في القاسم." },
+    { id:"LP", label:"آداب وفلسفة", subs:[
+      S2("ar","اللغة العربية وآدابها",5,1), S2("phi","الفلسفة",5),
+      S2("hisgeo","التاريخ والجغرافيا",4), S2("fr","اللغة الفرنسية",3,1),
+      S2("en","اللغة الإنجليزية",3,1), S2("isl","العلوم الإسلامية",2),
+      S2("math","الرياضيات",2), S2("phy","العلوم الفيزيائية",2,0,1),
+      S2("sci","علوم الطبيعة والحياة",2,0,1), S2("pe","التربية البدنية والرياضية",1) ]} ],
+  3:[ { id:"SE", label:"علوم تجريبية", subs:[
+      S2("sci","علوم الطبيعة والحياة",6,0,1), S2("math","الرياضيات",5),
+      S2("phy","العلوم الفيزيائية",5,0,1), S2("ar","اللغة العربية وآدابها",3,1),
+      S2("fr","اللغة الفرنسية",2,1), S2("en","اللغة الإنجليزية",2,1),
+      S2("phi","الفلسفة",2), S2("hisgeo","التاريخ والجغرافيا",2),
+      S2("isl","العلوم الإسلامية",2), S2("pe","التربية البدنية والرياضية",1) ]},
+    { id:"MATH", label:"رياضيات", subs:[
+      S2("math","الرياضيات",7), S2("phy","العلوم الفيزيائية",6,0,1),
+      S2("ar","اللغة العربية وآدابها",3,1), S2("fr","اللغة الفرنسية",2,1),
+      S2("en","اللغة الإنجليزية",2,1), S2("sci","علوم الطبيعة والحياة",2,0,1),
+      S2("phi","الفلسفة",2), S2("hisgeo","التاريخ والجغرافيا",2),
+      S2("isl","العلوم الإسلامية",2), S2("pe","التربية البدنية والرياضية",1) ]},
+    { id:"TM", label:"تقني رياضي", subs:[
+      S2("tech","التكنولوجيا",7,0,1), S2("math","الرياضيات",6),
+      S2("phy","العلوم الفيزيائية",6,0,1), S2("ar","اللغة العربية وآدابها",3,1),
+      S2("fr","اللغة الفرنسية",2,1), S2("en","اللغة الإنجليزية",2,1),
+      S2("phi","الفلسفة",2), S2("hisgeo","التاريخ والجغرافيا",2),
+      S2("isl","العلوم الإسلامية",2), S2("pe","التربية البدنية والرياضية",1) ]},
+    { id:"GE", label:"تسيير واقتصاد", subs:[
+      S2("acc","التسيير المحاسبي والمالي",6,0,1), S2("eco","الاقتصاد والمناجمنت",5),
+      S2("math","الرياضيات",5), S2("hisgeo","التاريخ والجغرافيا",4),
+      S2("ar","اللغة العربية وآدابها",3,1), S2("fr","اللغة الفرنسية",2,1),
+      S2("en","اللغة الإنجليزية",2,1), S2("isl","العلوم الإسلامية",2),
+      S2("law","القانون",2), S2("phi","الفلسفة",2),
+      S2("pe","التربية البدنية والرياضية",1) ]},
+    { id:"LE", label:"لغات أجنبية", subs:[
+      S2("ar","اللغة العربية وآدابها",5,1), S2("fr","اللغة الفرنسية",5,1),
+      S2("en","اللغة الإنجليزية",5,1), S2("l3","اللغة الأجنبية الثالثة",4,1),
+      S2("hisgeo","التاريخ والجغرافيا",2), S2("phi","الفلسفة",2),
+      S2("isl","العلوم الإسلامية",2), S2("math","الرياضيات",2),
+      S2("pe","التربية البدنية والرياضية",1) ]},
+    { id:"LP", label:"آداب وفلسفة", subs:[
+      S2("ar","اللغة العربية وآدابها",6,1), S2("phi","الفلسفة",6),
+      S2("hisgeo","التاريخ والجغرافيا",4), S2("fr","اللغة الفرنسية",3,1),
+      S2("en","اللغة الإنجليزية",3,1), S2("isl","العلوم الإسلامية",2),
+      S2("math","الرياضيات",2), S2("pe","التربية البدنية والرياضية",1) ]} ]
+};
+var CALC_BONUS = [
+  ["proj","مشاريع / مطالعة","يُضاف إلى المجموع فقط الجزء فوق 10"],
+  ["art","التربية الفنية","اختيارية — يُضاف إلى المجموع فقط الجزء فوق 10"],
+  ["tam","اللغة الأمازيغية","اختيارية — يُضاف إلى المجموع فقط الجزء فوق 10"]
+];
+
+/* ---------- اختيار الطور / السنة / الشعبة ---------- */
+function calcStreamObj(){
+  if(calcSel.stage !== "s") return null;
+  var list = CALC_SECONDARY[calcSel.year] || [];
+  for(var i=0;i<list.length;i++) if(list[i].id === calcSel.stream) return list[i];
+  return list[0] || null;
+}
+function calcSubjects(){
+  if(calcSel.stage === "p") return CALC_PRIMARY[calcSel.year] || [];
+  if(calcSel.stage === "m") return CALC_MIDDLE[calcSel.year] || [];
+  var st = calcStreamObj(); return st ? st.subs : [];
+}
+function calcTotalCoef(){
+  var t = 0;
+  calcSubjects().forEach(function(r){ t += (calcSel.stage === "p" ? 1 : (r[2] || 0)); });
+  return t;
+}
+function calcMax(){ return calcSel.stage === "p" ? 10 : 20; }
+function calcFieldsFor(r){
+  if(calcSel.stage === "p") return [{f:"taq",l:"التقويم"},{f:"ex",l:"الاختبار"}];
+  if(calcSel.stage === "m") return [{f:"taq",l:"التقويم"},{f:"far",l:"الفرض"},{f:"ex",l:"الاختبار"}];
+  var fs = [{f:"taq",l:"التقويم"},{f:"f1",l:"فرض 1"},{f:"f2",l:"فرض 2"},{f:"ex",l:"الاختبار"}];
+  if(r[3]) fs.push({f:"oral",l:"شفوي"});
+  if(r[4]) fs.push({f:"tp",l:"أعمال تطبيقية"});
+  return fs;
+}
+function renderCalcStageTabs(){
+  document.querySelectorAll("#calcStageTabs .tab").forEach(function(t){
+    t.classList.toggle("active", t.getAttribute("data-stage") === calcSel.stage);
+  });
+}
+function renderCalcYearChips(){
+  var box = $("calcYearChips"); box.innerHTML = "";
+  var years = calcSel.stage === "p" ? [1,2,3,4,5] : calcSel.stage === "m" ? [1,2,3,4] : [1,2,3];
+  var suf = calcSel.stage === "p" ? " ابتدائي" : calcSel.stage === "m" ? " متوسط" : " ثانوي";
+  years.forEach(function(n){
+    var b = document.createElement("button");
+    b.type = "button"; b.className = "chip" + (n === calcSel.year ? " active" : "");
+    b.textContent = "السنة " + ORD[n-1] + suf;
+    b.addEventListener("click", function(){
+      calcSel.year = n;
+      if(calcSel.stage === "s") calcSel.stream = ((CALC_SECONDARY[n] || [])[0] || {}).id || null;
+      saveCalc3(); renderCalcAll();
+    });
+    box.appendChild(b);
+  });
+}
+function renderCalcStreamChips(){
+  var box = $("calcStreamChips");
+  if(calcSel.stage !== "s"){ box.style.display = "none"; box.innerHTML = ""; return; }
+  box.style.display = "";
+  box.innerHTML = "";
+  (CALC_SECONDARY[calcSel.year] || []).forEach(function(st){
+    var b = document.createElement("button");
+    b.type = "button"; b.className = "chip" + (st.id === calcSel.stream ? " active" : "");
+    b.textContent = st.label;
+    b.addEventListener("click", function(){ calcSel.stream = st.id; saveCalc3(); renderCalcAll(); });
+    box.appendChild(b);
+  });
+}
+function renderCalcNotes(){
+  var note = $("calcStageNote"), formula = $("calcFormulaNote");
+  var total = calcTotalCoef();
+  if(calcSel.stage === "p"){
+    note.textContent = calcSel.year === 1
+      ? "السنة الأولى ابتدائي تقييمها وصفي (ملاحظات وتقديرات) بلا علامات رقمية."
+      : "العلامات من 10 — العربية والرياضيات: (التقويم + الاختبار) ÷ 2، وباقي المواد: علامة الاختبار فقط.";
+    formula.textContent = "صيغة الحساب — الابتدائي (على 10): اللغة العربية والرياضيات: علامة المادة = (التقويم + الاختبار) ÷ 2، وباقي المواد: علامة المادة = علامة الاختبار. المعدل الفصلي = مجموع علامات المواد ÷ عدد المواد المحسوبة (معامل كل مادة 1).";
+  } else if(calcSel.stage === "m"){
+    note.textContent = "العلامات من 20 — مجموع معاملات السنة: " + total + ". التاريخ والجغرافيا مدخل واحد بمعاملهما المشترك، والإعلام الآلي لا يدخل في حساب المعدل.";
+    formula.textContent = "صيغة الحساب — المتوسط (على 20): معدل المراقبة المستمرة = (التقويم + الفرض) ÷ 2، وعلامة المادة = (معدل المراقبة المستمرة + الاختبار × 2) ÷ 3. المعدل الفصلي = مجموع (علامة المادة × المعامل) ÷ مجموع معاملات المواد المحسوبة.";
+  } else {
+    var st = calcStreamObj();
+    note.textContent = "العلامات من 20 — " + (st ? st.label : "") + " — مجموع معاملات الشعبة: " + total + " (بدون المواد الاختيارية).";
+    formula.textContent = "صيغة الحساب — الثانوي (على 20): علامة المادة = (التقويم + معدل الفروض + الشفوي إن أُدخل + الأعمال التطبيقية إن أُدخلت + الاختبار × 2) ÷ (4 + عدد الحقول الاختيارية المدخلة). المعاملات وفق القرار الوزاري رقم 186 المؤرخ في 23 مارس 2006، الساري المفعول بموجب القرار رقم 36 المؤرخ في 9 سبتمبر 2026 الذي ألغى القرار رقم 20 (جويلية 2026). المواد الاختيارية (مشاريع/مطالعة، التربية الفنية، اللغة الأمازيغية): يُضاف إلى المجموع فقط الجزء فوق 10، ولا تدخل معاملاتها في القاسم. التربية البدنية معامل 1 (تُحذف للمعفيين طبيًا — اترك حقولها فارغة).";
+  }
+}
+
+/* ---------- بناء صفوف المواد ---------- */
+function calcFieldInput(r, fld, saved){
+  var max = calcMax();
+  var v = saved && saved[fld.f] != null ? saved[fld.f] : "";
+  return '<label class="fld"><span>' + esc(fld.l) + '</span>' +
+    '<input class="mark-input" type="number" min="0" max="' + max + '" step="0.25" inputmode="decimal" placeholder="—" ' +
+    'data-sid="' + r[0] + '" data-field="' + fld.f + '" value="' + esc(String(v)) + '" ' +
+    'aria-label="' + esc(fld.l + " — " + r[1]) + '"></label>';
+}
+function renderCalcRows(){
+  var box = $("calcRows"); box.innerHTML = "";
+  var savedAll = calcMarks();
+  if(calcSel.stage === "p" && calcSel.year === 1){
+    box.innerHTML = '<div class="empty-note">السنة الأولى ابتدائي تقييمها وصفي بلا علامات رقمية — تُكتب ملاحظات وتقديرات (مثل: حسن، حسن جدًا) بدل العلامات، لذلك لا توجد حقول إدخال هنا.</div>';
+    renderCalcBonus(); updateCalcResult(); return;
+  }
+  calcSubjects().forEach(function(r){
+    var row = document.createElement("div"); row.className = "calc-row";
+    var saved = savedAll[r[0]] || {};
+    var fields = calcFieldsFor(r).map(function(fld){ return calcFieldInput(r, fld, saved); }).join("");
+    var sub = "";
+    if(calcSel.stage === "p") sub = r[2] ? "<small>تُحسب (التقويم + الاختبار) ÷ 2</small>" : "<small>تُحسب علامة الاختبار فقط</small>";
+    else if(calcSel.stage === "m") sub = "<small>المراقبة = (التقويم + الفرض) ÷ 2</small>";
+    else sub = "<small>فرض واحد على الأقل يكفي — معدل الفروض = متوسط الفروض المدخلة</small>";
+    if(r[0] === "hisgeo" && calcSel.stage !== "p") sub = "<small>أدخل معدل التاريخ والجغرافيا معًا</small>";
+    if(r[0] === "pe" && calcSel.stage === "s") sub = "<small>معامل 1 — اتركها فارغة إن كنت معفيًا طبيًا</small>";
+    row.innerHTML =
+      '<span class="nm">' + esc(r[1]) + sub + '</span>' +
+      '<span class="coef-badge">المعامل: <b>' + (calcSel.stage === "p" ? 1 : r[2]) + '</b></span>' +
+      '<span class="calc-fields">' + fields + '</span>' +
+      '<span class="calc-mark" data-mark="' + r[0] + '">—</span>';
+    box.appendChild(row);
+  });
+  var st = calcStreamObj();
+  if(st && st.pending){
+    var pr = document.createElement("div"); pr.className = "calc-row pending-row";
+    pr.innerHTML = '<span class="nm">الفلسفة<small>شعبة لغات أجنبية — السنة الثانية ثانوي</small></span><span class="pending-tag">قيد التحقق — لا تُحتسب</span>';
+    box.appendChild(pr);
+  }
+  var inputs = box.querySelectorAll(".mark-input");
+  for(var i=0;i<inputs.length;i++) inputs[i].addEventListener("input", function(){ onCalcInput(this); });
+  renderCalcBonus();
+  updateCalcResult();
+}
+function renderCalcBonus(){
+  var box = $("calcBonus"); box.innerHTML = "";
+  if(calcSel.stage !== "s") return;
+  var savedAll = calcMarks();
+  var h = document.createElement("h3"); h.className = "calc-subhead"; h.textContent = "مواد اختيارية (نقاط إضافية — الجزء فوق 10 فقط)";
+  box.appendChild(h);
+  CALC_BONUS.forEach(function(b){
+    var row = document.createElement("div"); row.className = "calc-row";
+    var saved = savedAll["bonus-" + b[0]] || {};
+    var v = saved.v != null ? saved.v : "";
+    row.innerHTML =
+      '<span class="nm">' + esc(b[1]) + '<small>' + esc(b[2]) + '</small></span>' +
+      '<span class="coef-badge">لا تدخل في القاسم</span>' +
+      '<span class="calc-fields"><label class="fld"><span>العلامة / 20</span>' +
+      '<input class="mark-input" type="number" min="0" max="20" step="0.25" inputmode="decimal" placeholder="—" ' +
+      'data-sid="bonus-' + b[0] + '" data-field="v" value="' + esc(String(v)) + '" aria-label="' + esc(b[1]) + '"></label></span>' +
+      '<span class="calc-mark" data-mark="bonus-' + b[0] + '">—</span>';
+    box.appendChild(row);
+  });
+  var inputs = box.querySelectorAll(".mark-input");
+  for(var i=0;i<inputs.length;i++) inputs[i].addEventListener("input", function(){ onCalcInput(this); });
+}
+function onCalcInput(inp){
+  var sid = inp.getAttribute("data-sid"), f = inp.getAttribute("data-field");
+  var m = calcMarks();
+  if(!m[sid]) m[sid] = {};
+  var v = inp.value.trim();
+  if(v === "") delete m[sid][f]; else m[sid][f] = v;
+  if(!Object.keys(m[sid]).length) delete m[sid];
+  saveCalc3(); updateCalcResult();
+}
+
+/* ---------- الحساب ---------- */
+function parseMark(inp, max){
+  if(!inp) return { st:"empty" };
+  var v = inp.value.trim().replace(",", ".");
+  if(v === "") return { st:"empty" };
+  var n = parseFloat(v);
+  if(isNaN(n) || n < 0 || n > max) return { st:"invalid" };
+  return { st:"ok", n:n };
+}
+function inpFor(sid, field){
+  return document.querySelector('#calcRows input[data-sid="' + sid + '"][data-field="' + field + '"], #calcBonus input[data-sid="' + sid + '"][data-field="' + field + '"]');
+}
+function setMarkEl(sid, html){
+  var el = document.querySelector('[data-mark="' + sid + '"]');
+  if(el) el.innerHTML = html;
+}
+function gradeLabel(avg, max){
+  var t = max === 10 ? [8, 7, 6, 5] : [16, 14, 12, 10];
+  if(avg >= t[0]) return "ممتاز";
+  if(avg >= t[1]) return "جيد جدًا";
+  if(avg >= t[2]) return "جيد";
+  if(avg >= t[3]) return "مقبول";
+  return "يحتاج مراجعة";
+}
+function updateCalcResult(){
+  var max = calcMax();
+  var rows = calcSubjects();
+  var sum = 0, coefSum = 0, counted = 0, empty = 0, invalid = 0;
+  if(!(calcSel.stage === "p" && calcSel.year === 1)){
+    rows.forEach(function(r){
+      var coef = calcSel.stage === "p" ? 1 : (r[2] || 0);
+      var mark = null, sub = "";
+      if(calcSel.stage === "p"){
+        var taq = parseMark(inpFor(r[0], "taq"), max);
+        var ex = parseMark(inpFor(r[0], "ex"), max);
+        var bad = (taq.st === "invalid" || ex.st === "invalid");
+        if(bad) invalid++;
+        if(r[2]){
+          if(taq.st === "ok" && ex.st === "ok") mark = (taq.n + ex.n) / 2;
+          else if(!bad) empty++;
+        } else {
+          if(ex.st === "ok") mark = ex.n;
+          else if(!bad) empty++;
+        }
+        if(mark != null) sub = "علامة المادة";
+      } else if(calcSel.stage === "m"){
+        var taq2 = parseMark(inpFor(r[0], "taq"), max);
+        var far = parseMark(inpFor(r[0], "far"), max);
+        var ex2 = parseMark(inpFor(r[0], "ex"), max);
+        if(taq2.st === "invalid" || far.st === "invalid" || ex2.st === "invalid") invalid++;
+        else if(taq2.st === "ok" && far.st === "ok" && ex2.st === "ok"){
+          var mon = (taq2.n + far.n) / 2;
+          mark = (mon + ex2.n * 2) / 3;
+          sub = "المراقبة: " + mon.toFixed(2);
+        } else empty++;
+      } else {
+        var taq3 = parseMark(inpFor(r[0], "taq"), max);
+        var f1 = parseMark(inpFor(r[0], "f1"), max);
+        var f2 = parseMark(inpFor(r[0], "f2"), max);
+        var ex3 = parseMark(inpFor(r[0], "ex"), max);
+        var oral = r[3] ? parseMark(inpFor(r[0], "oral"), max) : { st:"empty" };
+        var tp = r[4] ? parseMark(inpFor(r[0], "tp"), max) : { st:"empty" };
+        var reqBad = (taq3.st === "invalid" || ex3.st === "invalid");
+        var optBad = (oral.st === "invalid" || tp.st === "invalid");
+        if(reqBad || optBad) invalid++;
+        var fVals = [];
+        if(f1.st === "ok") fVals.push(f1.n);
+        if(f2.st === "ok") fVals.push(f2.n);
+        if(!reqBad && taq3.st === "ok" && ex3.st === "ok" && fVals.length){
+          var fMean = fVals.reduce(function(a,b){ return a+b; }, 0) / fVals.length;
+          var extra = 0, div = 4;
+          if(oral.st === "ok"){ extra += oral.n; div += 1; }
+          if(tp.st === "ok"){ extra += tp.n; div += 1; }
+          mark = (taq3.n + fMean + extra + ex3.n * 2) / div;
+          sub = "معدل الفروض: " + fMean.toFixed(2);
+        } else if(!reqBad && !optBad) empty++;
+      }
+      ["taq","far","f1","f2","ex","oral","tp"].forEach(function(fd){
+        var ip = inpFor(r[0], fd);
+        if(ip){
+          var pv = parseMark(ip, max);
+          ip.classList.toggle("invalid", pv.st === "invalid");
+        }
+      });
+      if(mark == null){ setMarkEl(r[0], "—"); return; }
+      setMarkEl(r[0], (sub ? "<small>" + sub + "</small>" : "") + mark.toFixed(2) + " <small>/ " + max + "</small>");
+      sum += mark * coef; coefSum += coef; counted++;
+    });
+  }
+  var bonusPts = 0;
+  if(calcSel.stage === "s"){
+    CALC_BONUS.forEach(function(b){
+      var ip = inpFor("bonus-" + b[0], "v");
+      var pv = parseMark(ip, 20);
+      if(ip) ip.classList.toggle("invalid", pv.st === "invalid");
+      if(pv.st === "invalid") invalid++;
+      else if(pv.st === "ok"){
+        if(pv.n > 10) bonusPts += pv.n - 10;
+        setMarkEl("bonus-" + b[0], "يُضاف: +" + (pv.n > 10 ? (pv.n - 10).toFixed(2) : "0.00"));
+      } else setMarkEl("bonus-" + b[0], "—");
+    });
+  }
+  var box = $("calcResult");
+  if(calcSel.stage === "p" && calcSel.year === 1){
+    box.innerHTML = '<p class="calc-msg">السنة الأولى ابتدائي تقييمها وصفي بلا علامات رقمية — لا يُحسب معدل رقمي لها.</p>';
+    return;
+  }
+  if(!counted){
+    box.innerHTML = '<p class="calc-msg">أدخل علامات مادة واحدة كاملة على الأقل لحساب معدّلك.</p>' +
+      (empty ? '<p class="calc-note">بقيت ' + empty + ' مادة بدون علامات كاملة — لم تُحتسب في المعدل.</p>' : '') +
+      (invalid ? '<p class="calc-warn">تنبيه: توجد ' + invalid + ' علامة خارج المجال 0–' + max + ' — صحّحها لتُحتسب.</p>' : '');
+    return;
+  }
+  var total = sum + bonusPts;
+  var avg = coefSum ? total / coefSum : 0;
+  var grade = gradeLabel(avg, max);
+  var pts = Math.round(total * 100) / 100;
+  box.innerHTML =
+    '<div class="calc-avg">' + avg.toFixed(2) + ' <small>/ ' + max + '</small></div>' +
+    '<span class="grade-chip">' + grade + '</span>' +
+    '<p class="calc-details">مجموع النقاط: <b>' + pts + '</b> · المواد المحسوبة: <b>' + counted + '</b> من ' + rows.length +
+    (calcSel.stage === "p" ? '' : ' · مجموع معاملات المواد المحسوبة: <b>' + coefSum + '</b> من ' + calcTotalCoef()) + '</p>' +
+    (bonusPts > 0 ? '<p class="calc-note">منها نقاط إضافية (فوق 10) من المواد الاختيارية: <b>+' + bonusPts.toFixed(2) + '</b></p>' : '') +
+    (empty ? '<p class="calc-note">بقيت ' + empty + ' مادة بدون علامات كاملة — لم تُحتسب في المعدل.</p>' : '') +
+    (invalid ? '<p class="calc-warn">تنبيه: توجد ' + invalid + ' علامة خارج المجال 0–' + max + ' لم تُحتسب.</p>' : '');
+}
+$("calcClear").addEventListener("click", function(){
+  delete calcStore3.marks[calcKey()];
+  saveCalc3(); renderCalcRows();
+});
+
+/* ---------- تشغيل الحاسبة ---------- */
+document.querySelectorAll("#calcStageTabs .tab").forEach(function(t){
+  t.addEventListener("click", function(){
+    calcSel.stage = t.getAttribute("data-stage");
+    calcSel.year = 1;
+    if(calcSel.stage === "s") calcSel.stream = ((CALC_SECONDARY[1] || [])[0] || {}).id || null;
+    saveCalc3(); renderCalcAll();
+  });
+});
+function renderCalcAll(){
+  renderCalcStageTabs(); renderCalcYearChips(); renderCalcStreamChips(); renderCalcNotes(); renderCalcRows();
+}
+function initCalc(){
+  if(calcSel.stage === "p" && calcSel.year > 5) calcSel.year = 1;
+  if(calcSel.stage === "m" && calcSel.year > 4) calcSel.year = 1;
+  if(calcSel.stage === "s"){
+    if(calcSel.year > 3) calcSel.year = 1;
+    if(!calcStreamObj()) calcSel.stream = ((CALC_SECONDARY[calcSel.year] || [])[0] || {}).id || null;
+  }
+  renderCalcAll();
+}
+initCalc();
+
+/* ---------- التشغيل ---------- */
+renderChips();
+renderCards();
+renderDashboard();
+initCalc();
+watchReveals(document);
+</script>
+</body>
+</html>
